@@ -1,1 +1,36 @@
+Phase  1
 
+Week 1 
+
+Computer Hardware Components :
+
+Montherboard  - 
+
+Purpose - Its purpose is to connect power and allow communcation between CPU,RAM storage ,expansion cars and other hard way componets .
+
+CPU, cores and threads -
+
+CPU Core Purpose- A CPU core is a physical processing unit within the processor that reads, decodes, and executes instructions independently. More cores mean a CPU can handle multiple tasks in parallel, which is crucial for workloads that can be divided into separate threads, such as video rendering, compiling code, or running multiple virtual machines
+
+CPU Threads Purpose -
+A thread is a logical execution path that allows a single core to manage multiple instruction streams concurrently.
+
+RAM ( Random Access Memory)
+
+Purpose - tempolry stores data and programs that the cpu needs to access quickly , allowing fast processing and smooth multasking, holding active files for rapid uses .
+
+HDD (Hard disk drive)
+
+Purpose - the purpose of HDD is to provide long term , non- volatile storage for computer operaing system like word document.
+
+SDD ( solid state drive) 
+
+purpose -  is used to sotre data and appliacation with much faster speed and higher durabaility and lower power consumptions  then HDD 
+
+NVMe ( Non-volatile memory express)
+
+Purpose - is a technology that allows SSDs to read and write data extremely fast using PCIe connections. It reduces delays, handles multiple tasks at once, and is faster than older SATA storage connections
+
+PCle 
+
+Purpose PCIe (Peripheral Component Interconnect Express) is a high-speed connection that allows computer components, like graphics cards (GPUs) and NVMe SSDs, to transfer data quickly between the motherboard and CPU. 
